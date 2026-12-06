@@ -126,5 +126,5 @@ function installLab(){
   $('run').onclick=run;$('manual').onclick=manual;$('sample').onclick=loadSample;$('validate').onclick=showReview;$('export').onclick=exportResult;
   $('report').onclick=()=>{if(validated)download('endy-resolver-review.json',JSON.stringify({origin,source:source(),proposal:validated.p||null,review:validated.r||null,bypass:!!validated.bypass,rawResponse:$('raw').value},null,2));};
   $('library').value=JSON.stringify(demoLibrary,null,2);
-  status('Ready. Load S01 or enter text. Native AI: '+(typeof window.resolverNativeAI==='function'?'adapter present (live service not yet tested)':'unavailable in this environment'));
+  status('Ready. Load S01 or enter text. Native AI: '+(typeof window.resolverNativeAI==='function'?'adapter present (check live response)':'unavailable in this environment'));
 }
