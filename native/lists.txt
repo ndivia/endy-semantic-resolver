@@ -1,0 +1,2 @@
+ai = {import:ai-text-plugin}
+title = ENDY Resolver Lab 0.2
